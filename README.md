@@ -42,7 +42,17 @@ This project uses an Artificial Neural Network (ANN) to predict the presence of 
 - Early stopping to reduce overfitting
 
 ## Model Performance
+Model                Accuracy
+ANN                  90.16%
+Logistic Regression  88.52%
+SVM                  88.52%
 
+ANN evaluation:
+Precision: 89.29%
+Recall: 89.29%
+F1-score: 89.29%
+
+**5-Fold Cross-Validation Analysis**
 Five-fold stratified cross-validation was performed to evaluate the consistency of Logistic Regression, SVM, and ANN models. Logistic Regression achieved the highest average accuracy (85.47%) and F1-score (83.32%). SVM achieved the highest recall (80.56%). Although ANN achieved competitive performance, its average accuracy and F1-score were lower than those of the classical models. ANN also showed greater variation in recall across folds.
 
 ## Results
