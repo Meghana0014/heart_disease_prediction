@@ -3,6 +3,32 @@
 ## Project Overview
 This project uses an Artificial Neural Network (ANN) to predict the presence of heart disease based on patient medical attributes. It also compares ANN performance with Logistic Regression and Support Vector Machine (SVM) models.
 
+
+## Project Workflow
+
+The following diagram illustrates the complete workflow of the Heart Disease Prediction project, from dataset collection and preprocessing to model training, evaluation, and comparison.
+
+```mermaid
+flowchart TD
+    A["UCI Heart Disease Dataset"] --> B["Data Loading"]
+    B --> C["Data Preprocessing"]
+    C --> D["Handle Missing Values"]
+    D --> E["Encode Categorical Features"]
+    E --> F["Feature Scaling"]
+    F --> G["Stratified Train-Test Split"]
+    G --> H["Model Training"]
+    H --> I["Logistic Regression"]
+    H --> J["Support Vector Machine"]
+    H --> K["Artificial Neural Network"]
+    I --> L["Model Evaluation"]
+    J --> L
+    K --> L
+    L --> M["Accuracy, Precision, Recall, F1-Score"]
+    M --> N["5-Fold Stratified Cross-Validation"]
+    N --> O["Model Comparison and Stability Analysis"]
+    O --> P["Final Results and Report"]
+```
+
 ## Dataset
 - **Source:** UCI Machine Learning Repository
 - **Dataset:** Heart Disease (ID: 45)
