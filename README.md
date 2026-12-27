@@ -81,6 +81,24 @@ F1-score: 89.29%
 **5-Fold Cross-Validation Analysis**
 Five-fold stratified cross-validation was performed to evaluate the consistency of Logistic Regression, SVM, and ANN models. Logistic Regression achieved the highest average accuracy (85.47%) and F1-score (83.32%). SVM achieved the highest recall (80.56%). Although ANN achieved competitive performance, its average accuracy and F1-score were lower than those of the classical models. ANN also showed greater variation in recall across folds.
 
+## Limitations
+
+- **Limited Dataset Size:** The project uses 303 records from the UCI Heart Disease dataset, which may not represent the wider population.
+- **Model Generalization:** The models were evaluated using a train-test split and 5-fold stratified cross-validation. Performance on completely independent datasets has not been tested.
+- **Model Performance:** The ANN did not outperform Logistic Regression and SVM in average cross-validation accuracy and F1-score.
+- **Feature Limitations:** The prediction depends only on the features available in the selected dataset.
+- **Clinical Applicability:** This project is developed for educational and research purposes. It is not a clinically validated diagnostic system and should not be used to make medical decisions.
+
+## Future Work
+
+- **Larger Datasets:** Evaluate the models using larger and more diverse heart disease datasets.
+- **Hyperparameter Tuning:** Experiment with different ANN architectures, learning rates, batch sizes, and regularization techniques.
+- **Advanced Models:** Explore Random Forest, XGBoost, and other machine learning algorithms.
+- **Explainable AI:** Use SHAP or other explainability techniques to understand which features influence predictions.
+- **Quantum Machine Learning:** Explore quantum machine learning approaches and compare their performance with classical models.
+- **Model Deployment:** Develop a simple web application to demonstrate predictions for educational purposes.
+- **External Validation:** Test the models on an independent dataset to evaluate their generalization ability.
+
 ## Results
 
 Visual comparisons and confusion matrices are available in the `results/` folder.
@@ -106,9 +124,6 @@ heart-disease-prediction-ann/
 2. Install dependencies using `pip install -r requirements.txt`.
 3. Open `notebooks/Heart_Disease_ANN.ipynb` in Google Colab or Jupyter Notebook.
 4. Run the notebook cells in order.
-
-## Limitations
-The dataset is relatively small, and the evaluation uses a single train-test split. The results are educational and experimental, not suitable for clinical diagnosis or medical decision-making.
 
 ## Author
 B.Tech Computer Science and Engineering Student
