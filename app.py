@@ -85,16 +85,6 @@ st.markdown(
         font-size: 0.8rem;
         font-weight: 500;
     }
-    .disclaimer-box {
-        background: #FFFBEB;
-        border: 1px solid #FDE68A;
-        border-left: 4px solid #D97706;
-        border-radius: 10px;
-        padding: 0.75rem 1rem;
-        font-size: 0.88rem;
-        color: #78350F;
-        margin-bottom: 1.25rem;
-    }
     .metric-card {
         background: #FFFFFF;
         border: 1px solid #E2E8F0;
@@ -811,18 +801,6 @@ def main() -> None:
                 <span class="hero-pill">UCI Dataset · 303 Records</span>
                 <span class="hero-pill">13 → 28 Feature Pipeline</span>
             </div>
-        </div>
-        """,
-        unsafe_allow_html=True,
-    )
-
-    st.markdown(
-        """
-        <div class="disclaimer-box">
-            <strong>Educational Notice:</strong> This application is for educational and research
-            demonstration only. It is <strong>not</strong> a clinically validated diagnostic system
-            and must not be used for medical decisions or to replace advice from a qualified
-            healthcare professional.
         </div>
         """,
         unsafe_allow_html=True,
