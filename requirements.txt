@@ -1,6 +1,9 @@
-ucimlrepo
-numpy
-pandas
-scikit-learn
-tensorflow
-matplotlib
+streamlit>=1.50.0
+numpy>=1.26.0
+pandas>=2.0.0
+scipy>=1.11.0
+scikit-learn>=1.4.0
+h5py>=3.10.0
+plotly>=5.20.0
+matplotlib>=3.8.0
+ucimlrepo>=0.0.7
